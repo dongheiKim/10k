@@ -1,9 +1,12 @@
  /* 베이스 시작 */
+ html {
+  font-size: 16px;
+ }
  body {
    background-color: #044a0c;
    font-size: 4.26667vw;
    color: white;
-   font-family: 'Gmarket Sans TTF';
+   font-family: var(--font-base);
  }
   .img-10000hour {
     width: 73vw;
@@ -625,16 +628,16 @@
 
 /* 폰트 */
 .font-style {
-  font-family: 'Gmarket Sans TTF';
+  font-family: var(--font-medium);
   color: white;
 }
 .font-style-sub-title {
-  font-family: 'tvN Enjoystories';
+  font-family: var(--font-quote);
   font-weight: normal;
   color: #fcee21;
 }
 .text-center {
-  font-family: 'Gmarket Sans TTF';
+  font-family: var(--font-medium);
 }
 /* 폰트 -끝- */
 
@@ -644,13 +647,13 @@
 }
 .calculate-text {
   display: flex;
-  font-family: 'Gmarket Sans TTF';
+  font-family: var(--font-medium);
 }
 .tying-form {
   border: none;
   text-align: center;
   border-radius: 7px;
-  font-family: 'Gmarket Sans TTF';
+  font-family: var(--font-medium);
   font-weight: 400;
   color: #BABCBE;
 }
@@ -666,7 +669,7 @@
 }
 .calculate-btn {
   background-color: #fcee21;
-  font-family: 'Gmarket Sans TTF';
+  font-family: var(--font-medium);
   font-weight: 800;
   border: none;
   color: #5b2386;
@@ -685,7 +688,7 @@
 }
 .share-btn-run {
   background-color: #fcee21;
-  font-family: 'Gmarket Sans TTF';
+  font-family: var(--font-medium);
   font-weight: 800;
   border: none;
   color: #5b2386;
@@ -694,7 +697,7 @@
 }
 .share-btn-share {
   background-color: #ffffff;
-  font-family: 'Gmarket Sans TTF';
+  font-family: var(--font-medium);
   font-weight: 800;
   border: none;
   color: #5b2386;
@@ -711,7 +714,7 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  font-family: 'Gmarket Sans TTF';
+  font-family: var(--font-medium);
   text-align: center;
 }
 .temporary-text {
